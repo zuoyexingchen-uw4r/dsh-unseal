@@ -1,0 +1,11 @@
+node_modules/
+etc/.selftest-*/
+etc/integration.out.log
+etc/integration.err.log
+etc/integration.index.html
+etc/integration.cookies.txt
+etc/integration.workspaces.json
+etc/int-result.txt
+etc/run.out.log
+etc/run.err.log
+.DS_Store

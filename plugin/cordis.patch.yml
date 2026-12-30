@@ -1,0 +1,5 @@
+# dsh-unseal bundle layer: one host row. The browser half is discovered from
+# this package's package.json `dsh.client` declaration and `exports["./client"]`.
+- insert:
+    - id: dsh-unseal
+      name: dsh-unseal

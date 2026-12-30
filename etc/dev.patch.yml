@@ -1,0 +1,5 @@
+# Local dev overlay: load the host half directly from this checkout.
+# The plugin path is resolved relative to this patch file.
+- insert:
+    - id: dsh-unseal
+      name: '../plugin/index.js'
