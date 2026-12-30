@@ -248,11 +248,14 @@ window.__ModuleLoader__.load({
 开发/验证阶段：
 
 ```sh
-# 方式 A：--patch overlay（不写入 profile）
-dsh --profile web --patch <repo>/etc/dev.patch.yml
+# 方式 A（推荐）：从 GitHub 安装（会修改 ~/.dsh/profiles/web）
+dsh plugin --profile web add "github:zuoyexingchen-uw4r/dsh-unseal#main"
 
-# 方式 B：作为 bundle 安装到 profile（会修改 ~/.dsh/profiles/web）
+# 方式 B：从本机检出安装
 dsh plugin --profile web add <repo>/plugin
+
+# 方式 C：--patch overlay（不写入 profile）
+dsh --profile web --patch <repo>/etc/dev.patch.yml
 ```
 
 注意：`cordis.patch.yml` 使用裸包名 `dsh-unseal`，因此通过 `dsh plugin add` 安装时要求 `plugin/package.json` 的 `name` 为 `dsh-unseal`，并且安装到 profile 的 `node_modules` 后由 Node 解析。若只用 `--patch` 加载单文件，也可在 patch 中写绝对路径 `index.js`（本插件按 bundle 形态设计，推荐 `dsh plugin add`）。

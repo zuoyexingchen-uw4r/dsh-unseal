@@ -15,13 +15,19 @@ DeepSeek Harness (DSH) 插件：管理 Windows 工作区根目录的完整性标
 ## 安装
 
 ```sh
-dsh plugin --profile web add <path-to-repo>/plugin
+dsh plugin --profile web add "github:zuoyexingchen-uw4r/dsh-unseal#main"
+```
+
+也可以从本机检出目录安装（开发）：
+
+```sh
+dsh plugin --profile web add "<path-to-repo>/plugin"
 ```
 
 本地开发 overlay：
 
 ```sh
-dsh --profile web --patch <path-to-repo>/etc/dev.patch.yml
+dsh --profile web --patch "<path-to-repo>/etc/dev.patch.yml"
 ```
 
 ## 验证

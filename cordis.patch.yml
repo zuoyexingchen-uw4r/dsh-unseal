@@ -1,0 +1,5 @@
+# dsh-unseal bundle layer (repository-root installable package).
+# The host entry and browser half are resolved through package.json main/exports.
+- insert:
+    - id: dsh-unseal
+      name: dsh-unseal
